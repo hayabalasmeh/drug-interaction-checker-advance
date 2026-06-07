@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DDI Enterprise V4</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+<img src="assets/moh_logo.jfif" class="logo">
+<h1>Drug Interaction Checker</h1>
+<h3>AlHussain New Salt Hospital</h3>
+<button onclick="toggleLang()">AR | EN</button>
+</header>
+
+<div class="panel">
+<input id="drugA" list="druglist" placeholder="Drug A">
+<input id="drugB" list="druglist" placeholder="Drug B">
+<datalist id="druglist"></datalist>
+
+<select id="severity">
+<option value="">All Severities</option>
+<option>Major</option><option>Moderate</option><option>Minor</option>
+</select>
+
+<button onclick="searchDDI()">Search</button>
+<button onclick="window.print()">PDF</button>
+</div>
+
+<div id="analytics"></div>
+<div id="results"></div>
+
+<footer>
+<a href="#" onclick="showRefs()">📚 References</a> |
+<a href="admin/admin.html">Admin Panel</a>
+</footer>
+
+<div id="refs" class="modal"><div class="content">
+<h2>References</h2>
+<ul><li>References for AlHussain New Salt Hospital – Major Drug–Drug Interaction (DDI) Protocol</li><li>1. Lexicomp Online, Drug Interactions: Wolters Kluwer Health, 2025 update.</li><li>2. Micromedex® Solutions (IBM Watson Health), Drug Interactions Database.</li><li>3. Drugs.com Interaction Checker.</li><li>4. Goodman & Gilman’s The Pharmacological Basis of Therapeutics, 14th Edition (2023).</li><li>5. AHFS Drug Information (American Society of Health-System Pharmacists), 2024 Edition.</li><li>6. UpToDate® – 'Digoxin: Drug Information' and 'Interactions of digoxin with other drugs' (updated 2025).</li><li>7. FDA Drug Label: Digoxin (Lanoxin®). Revised 2023 – U.S. Food and Drug Administration.</li><li>8. European Society of Cardiology (ESC) Heart Failure Guidelines, 2023.</li><li>9. Stockley’s Drug Interactions, 12th Edition, Pharmaceutical Press, 2022.</li><li>10. FDA Drug Safety Communications  (2024).</li><li>11. European Medicines Agency (EMA) Pharmacovigilance Updates – CYP1A2 inhibitors and tizanidine (2023).</li><li>12. Goodman & Gilman’s The Pharmacological Basis of Therapeutics, 14th Edition,
+ McGraw-Hill, 2023.</li><li>13. DrugBank Online – Theophylline and metabolic interactions profile, accessed October 2025</li><li>14. AHFS Drug Information, American Society of Health-System Pharmacists, 2024.</li><li>15. British National Formulary (BNF) 87, NICE Publications, 2024.</li><li>16. U.S. Food and Drug Administration (FDA). Drug Safety Communications, 2024.</li><li>17. European Society of Cardiology (ESC) Guidelines for the Management of Cardiovascular Diseases, 2023.
+Used for combining ACEI/ARBs, NSAIDs, and anticoagulant monitoring.</li><li>18. World Health Organization (WHO). Model Formulary, 2023 revision.</li></ul>
+<button onclick="hideRefs()">Close</button>
+</div></div>
+
+<script src="js/app.js"></script>
+</body></html>
